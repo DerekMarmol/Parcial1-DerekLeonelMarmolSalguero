@@ -1,0 +1,29 @@
+body{
+    margin: 0;
+    background-color: beige;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-size: 14px;
+}
+
+ul{
+    display: flex;
+    list-style: none;
+    gap: 15px;
+    padding: 0;
+
+}
+
+a{
+    color:blue;
+    text-decoration: none;
+    margin: 2px;
+    padding: 2px;
+    transition: font-size 0.2s;
+}
+
+a:hover{
+    font-size: 18px;
+}
